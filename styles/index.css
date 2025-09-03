@@ -1,0 +1,168 @@
+@import url('https://fonts.cdnfonts.com/css/earth-orbiter?styles=32385,32390,32391,32404,32416');
+
+@font-face {
+    font-family: 'Deacon Blues';
+    src: url('/fonts/deaconblues.ttf') format('truetype')
+}
+
+@font-face {
+    font-family: 'Deacon Half';
+    src: url('/fonts/deaconblueshalf.ttf') format('truetype')
+}
+
+@font-face {
+    font-family: 'Deacon Half Chrome';
+    src: url('/fonts/deaconblueschrome.ttf') format('truetype')
+}
+
+* {
+    font-family: 'Earth Orbiter', sans-serif;
+}
+
+.font-bold {
+    font-family: 'Earth Orbiter Bold';
+}
+
+.font-italic {
+    font-family: 'Earth Orbiter Italic';
+}
+
+.font-extra-bold {
+    font-family: 'Earth Orbiter Extra-Bold';
+}
+
+.deaconBlue {
+    font-family: 'Deacon Blues', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+.deaconHalf {
+    font-family: 'Deacon Half', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+.deaconHalfChrome {
+    font-family: 'Deacon Half Chrome', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+.noFont{
+    font-family: sans-serif;
+}
+
+.title {
+    color: white;
+    text-shadow: 0 0 10px #eeeeee, 0 0 5px #E384FF, 0 0 10px #E384FF, 0 0 10px #E384FF,
+        0 0 0px #E384FF, 0 0 0px #E384FF, 0 0 0px #E384FF;
+}
+
+.switch {
+    position: relative;
+    display: inline-block;
+    width: 40px;
+    height: 20px;
+}
+
+.switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+/* The slider */
+.label-slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    border: 1px solid white;
+}
+
+.label-slider:before {
+    position: absolute;
+    content: "";
+    height: 12px;
+    width: 12px;
+    left: 4px;
+    bottom: 3px;
+    border: 1px solid white;
+    -webkit-transition: .4s;
+    transition: .4s;
+}
+
+input:checked+.label-slider {
+    /* background-color: #865DFF; */
+    border-color:  #865DFF;
+}
+input:checked+.label-slider:before {
+    -webkit-transform: translateX(18px);
+    -ms-transform: translateX(18px);
+    transform: translateX(18px);
+}
+
+.planet{
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background-color: white;
+    border: 1px solid white;
+}
+
+.gasGiant{
+    background-color: red;
+}
+
+.terrestrial{
+    background-color: #0E8388;
+}
+
+.superearth{
+    background-color: green;
+}
+
+.neptuneLike{
+    background-color: yellow;
+}
+
+.earth{
+    background-color: blue;
+}
+
+.jupiter{
+    background-color: orange;
+}
+
+.rangeSlider {
+    -webkit-appearance: none;  
+    appearance: none;
+    width: 100%; 
+    height: 25px; 
+    background: transparent;
+    border: 1px solid white;
+    outline: none; 
+    opacity: 0.7; 
+    -webkit-transition: .2s; 
+    transition: opacity .2s;
+  }
+  
+  
+  .rangeSlider:hover {
+    opacity: 1; 
+  }
+  
+  .rangeSlider::-webkit-slider-thumb {
+    -webkit-appearance: none; 
+    appearance: none;
+    width: 25px; 
+    height: 25px; 
+    background: transparent; 
+    border: 2px solid #865DFF;
+    cursor: pointer; 
+  }
+  
+  .rangeSlider::-moz-range-thumb {
+    width: 25px; 
+    height: 25px; 
+    background: transparent; 
+    border: 2px solid #865DFF; 
+    cursor: pointer; 
+  }
